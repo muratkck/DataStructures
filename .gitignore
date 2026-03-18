@@ -1,0 +1,5 @@
+bin/
+.settings/
+*.class
+.DS_Store
+.metadata/
